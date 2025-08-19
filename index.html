@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Get trusted insurance with SecureCover. We offer affordable life, car, home, and business coverage tailored to your needs. Protect what matters most - request your free quote today.">
+    <meta property="og:title" content="SecureCover Insurance Solutions | Life, Car, Home & Business Insurance">
+    <meta property="og:description" content="Get trusted insurance with SecureCover. We offer affordable life, car, home, and business coverage tailored to your needs.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://securecover.co.za">
+    <title>SecureCover Insurance Solutions | Life, Car, Home & Business Insurance</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "InsuranceAgency",
+      "name": "SecureCover Insurance Solutions",
+      "image": "https://images.unsplash.com/photo-1600880292203-757bb62b4baf",
+      "@id": "https://securecover.co.za",
+      "url": "https://securecover.co.za",
+      "telephone": "0817958994",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "123 Insurance Ave",
+        "addressLocality": "Cape Town",
+        "addressCountry": "ZA"
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "08:00",
+        "closes": "17:00"
+      } 
+    }
+    </script>
+    <style>
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1600880292203-757bb62b4baf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .testimonial-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        .service-card:hover .service-icon {
+            transform: scale(1.1);
+        }
+        .nav-link:hover {
+            color: #f59e0b;
+        }
+        .transition-all {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="font-sans bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center">
+                <i class="fas fa-shield-alt text-3xl text-blue-600 mr-2"></i>
+                <a href="#home" class="text-2xl font-bold text-blue-800">SecureCover</a>
+            </div>
+            
+            <!-- Mobile menu button -->
+            <div class="md:hidden">
+                <button id="menu-toggle" class="text-blue-800 focus:outline-none">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+            
+            <!-- Desktop Menu -->
+            <div class="hidden md:flex space-x-8">
+                <a href="#home" class="nav-link text-blue-800 font-medium transition-all">Home</a>
+                <a href="#about" class="nav-link text-blue-800 font-medium transition-all">About</a>
+                <a href="#services" class="nav-link text-blue-800 font-medium transition-all">Services</a>
+                <a href="#testimonials" class="nav-link text-blue-800 font-medium transition-all">Testimonials</a>
+                <a href="#contact" class="nav-link text-blue-800 font-medium transition-all">Contact</a>
+            </div>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white pb-4 px-4">
+            <a href="#home" class="block py-2 text-blue-800 font-medium">Home</a>
+            <a href="#about" class="block py-2 text-blue-800 font-medium">About</a>
+            <a href="#services" class="block py-2 text-blue-800 font-medium">Services</a>
+            <a href="#testimonials" class="block py-2 text-blue-800 font-medium">Testimonials</a>
+            <a href="#contact" class="block py-2 text-blue-800 font-medium">Contact</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg text-white py-20 md:py-32 px-4">
+        <div class="container mx-auto max-w-6xl">
+            <div class="md:w-2/3">
+                <h1 class="text-4xl md:text-5xl font-bold mb-4">Protect What Matters Most</h1>
+                <p class="text-xl md:text-2xl mb-8">We provide tailored insurance for life, car, home, and business – giving you peace of mind and financial security when it matters most.</p>
+                <p class="mb-8 text-lg">Choosing the right insurance isn't just about policies – it's about trust, protection, and securing your future. With SecureCover, you're backed by top insurers and personalized service.</p>
+                <a href="#contact" class="bg-yellow-500 hover:bg-yellow-600 text-blue-900 font-bold py-3 px-8 rounded-full transition-all inline-block">Get Covered Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trust Indicators -->
+    <section class="bg-blue-800 text-white py-8">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-wrap justify-center items-center">
+                <div class="flex items-center mx-4 my-2">
+                    <i class="fas fa-check-circle text-yellow-400 text-2xl mr-2"></i>
+                    <span>Trusted by 10,000+ Clients</span>
+                </div>
+                <div class="flex items-center mx-4 my-2">
+                    <i class="fas fa-star text-yellow-400 text-2xl mr-2"></i>
+                    <span>4.9/5 Customer Rating</span>
+                </div>
+                <div class="flex items-center mx-4 my-2">
+                    <i class="fas fa-handshake text-yellow-400 text-2xl mr-2"></i>
+                    <span>20+ Years Experience</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <div class="flex flex-col md:flex-row items-center">
+                <div class="md:w-1/2 mb-8 md:mb-0 md:pr-8">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                         alt="Professional insurance consultant" 
+                         class="rounded-lg shadow-xl w-full h-auto">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-3xl font-bold text-blue-800 mb-6">About SecureCover</h2>
+                    <p class="text-lg mb-6 text-gray-700">SecureCover Insurance Solutions is dedicated to helping individuals and businesses protect what matters most with reliable, affordable, and comprehensive insurance solutions.</p>
+                    <div class="mb-6">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-2">Our Mission</h3>
+                        <p class="text-gray-700">To provide peace of mind through trusted insurance partnerships and personalized service.</p>
+                    </div>
+                    <div class="mb-6">
+                        <h3 class="text-xl font-semibold text-blue-700 mb-2">Our Values</h3>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-yellow-500 mt-1 mr-2"></i>
+                                <span class="text-gray-700">Trust - We build long-term relationships based on honesty</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-yellow-500 mt-1 mr-2"></i>
+                                <span class="text-gray-700">Reliability - We're there when you need us most</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check-circle text-yellow-500 mt-1 mr-2"></i>
+                                <span class="text-gray-700">Security - Comprehensive protection for all aspects of life</span>
+                            </li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h3 class="text-xl font-semibold text-blue-700 mb-2">Our Partners</h3>
+                        <p class="text-gray-700 mb-4">We work with South Africa's top insurers to bring you the best coverage options at competitive rates.</p>
+                        <div class="flex flex-wrap gap-4">
+                            <div class="bg-gray-100 px-4 py-2 rounded">Insurer A</div>
+                            <div class="bg-gray-100 px-4 py-2 rounded">Insurer B</div>
+                            <div class="bg-gray-100 px-4 py-2 rounded">Insurer C</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <h2 class="text-3xl font-bold text-center text-blue-800 mb-4">Our Insurance Services</h2>
+            <p class="text-xl text-center text-gray-600 mb-12 max-w-3xl mx-auto">Explore our insurance services designed to keep you secure and prepared for the future.</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
+                <!-- Life Insurance -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden service-card transition-all">
+                    <img src="https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1974&q=80" 
+                         alt="Family with child" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-heart text-blue-600 text-xl service-icon transition-all"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-blue-800">Life Insurance</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6">Protect your loved ones with financial security. Our life insurance plans ensure your family's future is secure, no matter what happens.</p>
+                        <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-6 rounded-full transition-all inline-block">Request a Life Insurance Quote</a>
+                    </div>
+                </div>
+                
+                <!-- Car Insurance -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden service-card transition-all">
+                    <img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                         alt="Happy driver" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-car text-blue-600 text-xl service-icon transition-all"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-blue-800">Car Insurance</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6">Affordable, reliable coverage for every journey. Whether it's comprehensive or third-party, we've got the right protection for your vehicle.</p>
+                        <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-6 rounded-full transition-all inline-block">Get a Car Insurance Quote</a>
+                    </div>
+                </div>
+                
+                <!-- Home Insurance -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden service-card transition-all">
+                    <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                         alt="Modern home" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-home text-blue-600 text-xl service-icon transition-all"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-blue-800">Home Insurance</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6">Safeguard your property and belongings. Our home insurance covers everything from structural damage to theft of personal possessions.</p>
+                        <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-6 rounded-full transition-all inline-block">Protect Your Home Today</a>
+                    </div>
+                </div>
+                
+                <!-- Business Insurance -->
+                <div class="bg-white rounded-xl shadow-md overflow-hidden service-card transition-all">
+                    <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
+                         alt="Business meeting" 
+                         class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <div class="flex items-center mb-4">
+                            <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                <i class="fas fa-briefcase text-blue-600 text-xl service-icon transition-all"></i>
+                            </div>
+                            <h3 class="text-xl font-bold text-blue-800">Business Insurance</h3>
+                        </div>
+                        <p class="text-gray-600 mb-6">Protect your company, employees, and future. From liability to professional indemnity, we've got your business covered.</p>
+                        <a href="#contact" class="bg-blue-600 hover:bg-blue-700 text-white font-medium py-2 px-6 rounded-full transition-all inline-block">Secure Your Business Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-16 bg-blue-800 text-white">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <h2 class="text-3xl font-bold text-center mb-12">Why Choose SecureCover?</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="text-center px-4">
+                    <div class="bg-blue-700 p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-user-shield text-3xl text-yellow-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Personalized Service</h3>
+                    <p>We take time to understand your unique needs and recommend the perfect coverage for your situation.</p>
+                </div>
+                
+                <div class="text-center px-4">
+                    <div class="bg-blue-700 p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-hand-holding-usd text-3xl text-yellow-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Competitive Rates</h3>
+                    <p>Our relationships with top insurers mean we can negotiate better rates on your behalf.</p>
+                </div>
+                
+                <div class="text-center px-4">
+                    <div class="bg-blue-700 p-4 rounded-full w-20 h-20 flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-headset text-3xl text-yellow-400"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">24/7 Claims Support</h3>
+                    <p>When you need us most, we're there - with round-the-clock claims assistance and support.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="py-16 bg-white">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <h2 class="text-3xl font-bold text-center text-blue-800 mb-4">What Our Clients Say</h2>
+            <p class="text-xl text-center text-gray-600 mb-12">Don't just take our word for it - hear from our satisfied clients</p>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-gray-50 p-8 rounded-xl shadow-md testimonial-card transition-all">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic mb-6">"SecureCover made getting insurance simple and stress-free! Their consultant explained everything clearly and found me a great deal."</p>
+                    <div class="flex items-center">
+                        <div class="bg-blue-100 text-blue-800 font-bold rounded-full w-10 h-10 flex items-center justify-center mr-3">JD</div>
+                        <div>
+                            <h4 class="font-semibold">John D.</h4>
+                            <p class="text-sm text-gray-500">Life Insurance Client</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-xl shadow-md testimonial-card transition-all">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic mb-6">"Affordable coverage with excellent service. Highly recommend! They handled my car accident claim quickly and professionally."</p>
+                    <div class="flex items-center">
+                        <div class="bg-blue-100 text-blue-800 font-bold rounded-full w-10 h-10 flex items-center justify-center mr-3">SL</div>
+                        <div>
+                            <h4 class="font-semibold">Sarah L.</h4>
+                            <p class="text-sm text-gray-500">Car Insurance Client</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="bg-gray-50 p-8 rounded-xl shadow-md testimonial-card transition-all">
+                    <div class="flex items-center mb-4">
+                        <div class="text-yellow-400 mr-2">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p class="text-gray-700 italic mb-6">"Professional, trustworthy, and reliable. They reviewed our business insurance and saved us 30% while improving our coverage."</p>
+                    <div class="flex items-center">
+                        <div class="bg-blue-100 text-blue-800 font-bold rounded-full w-10 h-10 flex items-center justify-center mr-3">MR</div>
+                        <div>
+                            <h4 class="font-semibold">Michael R.</h4>
+                            <p class="text-sm text-gray-500">Business Insurance Client</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="text-center mt-12">
+                <a href="#contact" class="bg-yellow-500 hover:bg-yellow-600 text-blue-900 font-bold py-3 px-8 rounded-full transition-all inline-block">Get Your Free Quote Today</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-gray-50">
+        <div class="container mx-auto px-4 max-w-6xl">
+            <h2 class="text-3xl font-bold text-center text-blue-800 mb-4">Contact Us</h2>
+            <p class="text-xl text-center text-gray-600 mb-12">Get in touch for a free, no-obligation insurance consultation</p>
+            
+            <div class="flex flex-col md:flex-row gap-8">
+                <div class="md:w-1/2 bg-white p-8 rounded-xl shadow-md">
+                    <h3 class="text-2xl font-semibold text-blue-800 mb-6">Send Us a Message</h3>
+                    <form id="contact-form" class="space-y-4">
+                        <div>
+                            <label for="name" class="block text-gray-700 mb-2">Full Name</label>
+                            <input type="text" id="name" name="name" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                        </div>
+                        <div>
+                            <label for="email" class="block text-gray-700 mb-2">Email Address</label>
+                            <input type="email" id="email" name="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                        </div>
+                        <div>
+                            <label for="phone" class="block text-gray-700 mb-2">Phone Number</label>
+                            <input type="tel" id="phone" name="phone" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500" required>
+                        </div>
+                        <div>
+                            <label for="service" class="block text-gray-700 mb-2">Service Interested In</label>
+                            <select id="service" name="service" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500">
+                                <option value="">Select a service</option>
+                                <option value="life">Life Insurance</option>
+                                <option value="car">Car Insurance</option>
+                                <option value="home">Home Insurance</option>
+                                <option value="business">Business Insurance</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="message" class="block text-gray-700 mb-2">Message</label>
+                            <textarea id="message" name="message" rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                        </div>
+                        <button type="submit" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-3 px-6 rounded-full transition-all w-full">Send Message</button>
+                    </form>
+                </div>
+                
+                <div class="md:w-1/2">
+                    <div class="bg-white p-8 rounded-xl shadow-md mb-8">
+                        <h3 class="text-2xl font-semibold text-blue-800 mb-6">Contact Information</h3>
+                        <div class="space-y-6">
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-phone text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Phone</h4>
+                                    <p class="text-gray-600">081 795 8994</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-envelope text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Email</h4>
+                                    <p class="text-gray-600">info@securecover.co.za</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-map-marker-alt text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Address</h4>
+                                    <p class="text-gray-600">123 Insurance Ave, Cape Town, 8001</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start">
+                                <div class="bg-blue-100 p-3 rounded-full mr-4">
+                                    <i class="fas fa-clock text-blue-600"></i>
+                                </div>
+                                <div>
+                                    <h4 class="font-semibold text-gray-800">Hours</h4>
+                                    <p class="text-gray-600">Monday - Friday: 8:00 AM - 5:00 PM</p>
+                                    <p class="text-gray-600">Saturday: 9:00 AM - 1:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-8">
+                            <a href="https://wa.me/27817958994" class="bg-green-500 hover:bg-green-600 text-white font-bold py-3 px-6 rounded-full transition-all inline-block w-full text-center">
+                                <i class="fab fa-whatsapp mr-2"></i> Chat with Us Now
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="bg-white p-4 rounded-xl shadow-md">
+                        <div class="h-64 w-full rounded-lg overflow-hidden">
+                            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3306.325121477843!2d18.42358231521289!3d-34.02239998061396!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1dcc43e0d15a0a91%3A0x2b9a5d1f83a3e7a5!2sCape%20Town%20City%20Centre%2C%20Cape%20Town%2C%208000!5e0!3m2!1sen!2sza!4v1620000000000!5m2!1sen!2sza" 
+                                    width="100%" 
+                                    height="100%" 
+                                    style="border:0;" 
+                                    allowfullscreen="" 
+                                    loading="lazy"></iframe>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="py-16 bg-white">
+        <div class="container mx-auto px-4 max-w-3xl">
+            <h2 class="text-3xl font-bold text-center text-blue-800 mb-12">Frequently Asked Questions</h2>
+            
+            <div class="space-y-4">
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-4 bg-gray-50 hover:bg-gray-100 transition-all flex justify-between items-center">
+                        <span class="font-medium text-blue-800">How do I know which insurance I need?</span>
+                        <i class="fas fa-chevron-down text-blue-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden p-4 bg-white">
+                        <p class="text-gray-700">Our experienced consultants will assess your individual circumstances, lifestyle, and assets to recommend the right coverage for your needs. We take the time to explain all options so you can make an informed decision.</p>
+                    </div>
+                </div>
+                
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-4 bg-gray-50 hover:bg-gray-100 transition-all flex justify-between items-center">
+                        <span class="font-medium text-blue-800">What's the difference between comprehensive and third-party car insurance?</span>
+                        <i class="fas fa-chevron-down text-blue-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden p-4 bg-white">
+                        <p class="text-gray-700">Third-party insurance covers damage you cause to others' property or injuries to other people. Comprehensive insurance includes third-party coverage plus protection for your own vehicle against accidents, theft, and other damage. We can help you decide which option suits your vehicle and budget.</p>
+                    </div>
+                </div>
+                
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-4 bg-gray-50 hover:bg-gray-100 transition-all flex justify-between items-center">
+                        <span class="font-medium text-blue-800">How long does it take to get a quote?</span>
+                        <i class="fas fa-chevron-down text-blue-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden p-4 bg-white">
+                        <p class="text-gray-700">We can usually provide preliminary quotes within 24 hours for most insurance types. More complex cases (like business insurance) may take 2-3 business days as we carefully assess all risk factors to get you the best possible coverage at competitive rates.</p>
+                    </div>
+                </div>
+                
+                <div class="border border-gray-200 rounded-lg overflow-hidden">
+                    <button class="faq-toggle w-full text-left p-4 bg-gray-50 hover:bg-gray-100 transition-all flex justify-between items-center">
+                        <span class="font-medium text-blue-800">What happens if I need to make a claim?</span>
+                        <i class="fas fa-chevron-down text-blue-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-content hidden p-4 bg-white">
+                        <p class="text-gray-700">Our claims team is available 24/7 to assist you. Simply call our claims hotline or contact your consultant, and we'll guide you through the process, liaise with the insurer on your behalf, and ensure your claim is handled promptly and fairly.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Banner -->
+    <section class="py-12 bg-gradient-to-r from-blue-600 to-blue-800 text-white">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-3xl font-bold mb-4">Ready to Protect What Matters Most?</h2>
+            <p class="text-xl mb-8 max-w-2xl mx-auto">Get a free, no-obligation insurance quote today and experience the SecureCover difference.</p>
+            <a href="#contact" class="bg-yellow-500 hover:bg-yellow-600 text-blue-900 font-bold py-3 px-8 rounded-full transition-all inline-block">Get Your Free Quote</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-12 pb-6">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row justify-between mb-8">
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-shield-alt text-3xl text-blue-400 mr-2"></i>
+                        <span class="text-2xl font-bold">SecureCover</span>
+                    </div>
+                    <p class="text-gray-400 max-w-xs">Protecting what matters most with trusted insurance solutions since 2003.</p>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-3 gap-8">
+                    <div>
+                        <h3 class="text-lg font-semibold mb-4">Quick Links</h3>
+                        <ul class="space-y-2">
+                            <li><a href="#home" class="text-gray-400 hover:text-white transition-all">Home</a></li>
+                            <li><a href="#about" class="text-gray-400 hover:text-white transition-all">About Us</a></li>
+                            <li><a href="#services" class="text-gray-400 hover:text-white transition-all">Services</a></li>
+                            <li><a href="#testimonials" class="text-gray-400 hover:text-white transition-all">Testimonials</a></li>
+                            <li><a href="#contact" class="text-gray-400 hover:text-white transition-all">Contact</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg font-semibold mb-4">Services</h3>
+                        <ul class="space-y-2">
+                            <li><a href="#services" class="text-gray-400 hover:text-white transition-all">Life Insurance</a></li>
+                            <li><a href="#services" class="text-gray-400 hover:text-white transition-all">Car Insurance</a></li>
+                            <li><a href="#services" class="text-gray-400 hover:text-white transition-all">Home Insurance</a></li>
+                            <li><a href="#services" class="text-gray-400 hover:text-white transition-all">Business Insurance</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg font-semibold mb-4">Contact</h3>
+                        <ul class="space-y-2">
+                            <li class="flex items-start">
+                                <i class="fas fa-phone-alt text-blue-400 mt-1 mr-2"></i>
+                                <span>081 795 8994</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-envelope text-blue-400 mt-1 mr-2"></i>
+                                <span>info@securecover.co.za</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-map-marker-alt text-blue-400 mt-1 mr-2"></i>
+                                <span>123 Insurance Ave, Cape Town</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 pt-6">
+                <div class="flex flex-col md:flex-row justify-between items-center">
+                    <p class="text-gray-400 mb-4 md:mb-0">© 2023 SecureCover Insurance Solutions. All rights reserved.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white transition-all">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-all">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-all">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white transition-all">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.getElementById('menu-toggle').addEventListener('click', function() {
+            document.getElementById('mobile-menu').classList.toggle('hidden');
+        });
+
+        // FAQ toggle functionality
+        document.querySelectorAll('.faq-toggle').forEach(button => {
+            button.addEventListener('click', () => {
+                const content = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                
+                // Toggle content
+                content.classList.toggle('hidden');
+                
+                // Rotate icon
+                icon.classList.toggle('rotate-180');
+            });
+        });
+
+        // Form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Get form values
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const message = document.getElementById('message').value;
+            
+            // Here you would typically send the data to your server
+            // For this example, we'll just show an alert
+            alert(`Thank you, ${name}! Your message has been received. We'll contact you shortly at ${email} or ${phone} regarding ${service}.`);
+            
+            // Reset form
+            this.reset();
+        });
+
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    
+                    // Close mobile menu if open
+                    document.getElementById('mobile-menu').classList.add('hidden');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
